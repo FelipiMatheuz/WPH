@@ -1,21 +1,21 @@
 {
-    "generatedAt": "2026-12-09T10:00:46.418148156Z",
+    "generatedAt": "2026-12-09T17:03:39.094440200Z",
     "generatorVersion": "1.0.0",
     "files": [
         {
             "name": "prime-collections.json",
-            "size": 16362,
-            "sha256": "50c7c442ccc44329a37b14bc59587cfa0d17c214e53d6988da31f45eb2cb367d"
+            "size": 16688,
+            "sha256": "4ea9f342859ee69c6ee3d99204d163f9d4a2837f3899af47939245be93fc2abd"
         },
         {
             "name": "prime-sets.json",
-            "size": 100528,
-            "sha256": "af6fabc6cfd08f50eaa45c2b89c7aa536f4871d1dcab973d1ab71f78caa6ea9f"
+            "size": 102372,
+            "sha256": "04745f61e6da22d73bdb18b22d35a14b7c49f000d33c6ea80a6ab6470926bb8a"
         },
         {
             "name": "relics.json",
-            "size": 615353,
-            "sha256": "4043ff554740fa817fbfdf50a517b27140b4a4fc80df93cbfb8f2a321b54d794"
+            "size": 645615,
+            "sha256": "17fb2fcedf6376720cec6294c0f4c1da4d4a0d98032352bf577e033ce21be5b5"
         }
     ]
 }

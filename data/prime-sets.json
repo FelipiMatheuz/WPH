@@ -1677,6 +1677,29 @@
         ]
     },
     {
+        "id": "kullervo_prime",
+        "name": "Kullervo Prime",
+        "type": "WARFRAME",
+        "image": "https://wiki.warframe.com/images/thumb/KullervoPrimeIcon272.png/115px-KullervoPrimeIcon272.png",
+        "components": [
+            {
+                "id": "kullervo_prime_neuroptics",
+                "part": "NEUROPTICS",
+                "quantity": 1
+            },
+            {
+                "id": "kullervo_prime_chassis",
+                "part": "CHASSIS",
+                "quantity": 1
+            },
+            {
+                "id": "kullervo_prime_systems",
+                "part": "SYSTEMS",
+                "quantity": 1
+            }
+        ]
+    },
+    {
         "id": "larkspur_prime",
         "name": "Larkspur Prime",
         "type": "ARCH_GUN",
@@ -2423,6 +2446,29 @@
                 "id": "quassus_prime_blade",
                 "part": "BLADE",
                 "quantity": 2
+            }
+        ]
+    },
+    {
+        "id": "rauta_prime",
+        "name": "Rauta Prime",
+        "type": "PRIMARY",
+        "image": "https://wiki.warframe.com/images/thumb/RautaPrime.png/115px-RautaPrime.png",
+        "components": [
+            {
+                "id": "rauta_prime_stock",
+                "part": "STOCK",
+                "quantity": 1
+            },
+            {
+                "id": "rauta_prime_receiver",
+                "part": "RECEIVER",
+                "quantity": 1
+            },
+            {
+                "id": "rauta_prime_barrel",
+                "part": "BARREL",
+                "quantity": 1
             }
         ]
     },
@@ -3209,6 +3255,24 @@
                 "id": "venka_prime_gauntlet",
                 "part": "GAUNTLET",
                 "quantity": 2
+            }
+        ]
+    },
+    {
+        "id": "vitrica_prime",
+        "name": "Vitrica Prime",
+        "type": "MELEE",
+        "image": "https://wiki.warframe.com/images/thumb/VitricaPrime.png/115px-VitricaPrime.png?95e53",
+        "components": [
+            {
+                "id": "vitrica_prime_blade",
+                "part": "BLADE",
+                "quantity": 1
+            },
+            {
+                "id": "vitrica_prime_handle",
+                "part": "HANDLE",
+                "quantity": 1
             }
         ]
     },

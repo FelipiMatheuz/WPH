@@ -512,6 +512,102 @@
         ]
     },
     {
+        "id": "axi_a24",
+        "name": "A24",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "alternox_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "daikyu_prime_upper_limb",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "afentis_prime_barrel",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "yareli_prime_chassis",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "vitrica_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "bronco_prime",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_a25",
+        "name": "A25",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "athodai_prime_barrel",
+                "rarity": "RARE"
+            },
+            {
+                "id": "vadarya_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "styanax_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "corufell_prime_stock",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "venato_prime_handle",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "fang_prime",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_a27",
+        "name": "A27",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "akjagara_prime_barrel",
+                "rarity": "RARE"
+            },
+            {
+                "id": "scindo_prime_handle",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "mag_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "ember_prime_neuroptics",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "hikou_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "axi_a3",
         "name": "A3",
         "era": "AXI",
@@ -795,6 +891,38 @@
             },
             {
                 "id": "forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_b13",
+        "name": "B13",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "boar_prime_stock",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "frost_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "mesa_prime_chassis",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "carrier_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "vectis_prime_barrel",
                 "rarity": "COMMON"
             }
         ]
@@ -1211,6 +1339,38 @@
             },
             {
                 "id": "bronco_prime_barrel",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_c14",
+        "name": "C14",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "citrine_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "perigale_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "daikyu_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "vadarya_prime_stock",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "burston_prime_stock",
                 "rarity": "COMMON"
             }
         ]
@@ -1819,6 +1979,38 @@
             },
             {
                 "id": "braton_prime_stock",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_f6",
+        "name": "F6",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "frost_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "redeemer_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "reaper_prime_blade",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "latron_prime_barrel",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "bronco_prime_barrel",
                 "rarity": "COMMON"
             }
         ]
@@ -2784,6 +2976,70 @@
         ]
     },
     {
+        "id": "axi_k13",
+        "name": "K13",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "kompressa_prime_barrel",
+                "rarity": "RARE"
+            },
+            {
+                "id": "rauta_prime_stock",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "kestrel_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "steflos_prime_receiver",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "styanax_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "caliban_prime_chassis",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_k14",
+        "name": "K14",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "kullervo_prime_neuroptics",
+                "rarity": "RARE"
+            },
+            {
+                "id": "gyre_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "kompressa_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "afentis_prime_handle",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "paris_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "lex_prime_barrel",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "axi_k2",
         "name": "K2",
         "era": "AXI",
@@ -3643,6 +3899,38 @@
             },
             {
                 "id": "bronco_prime",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_n26",
+        "name": "N26",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "nyx_prime_neuroptics",
+                "rarity": "RARE"
+            },
+            {
+                "id": "volt_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "scindo_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "reaper_prime_handle",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "vasto_prime_receiver",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
                 "rarity": "COMMON"
             }
         ]
@@ -4955,6 +5243,38 @@
             },
             {
                 "id": "cedo_prime_stock",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "axi_s22",
+        "name": "S22",
+        "era": "AXI",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "scindo_prime_blade",
+                "rarity": "RARE"
+            },
+            {
+                "id": "vasto_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "nova_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "ash_prime_chassis",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "frost_prime_neuroptics",
                 "rarity": "COMMON"
             }
         ]
@@ -6491,6 +6811,38 @@
             },
             {
                 "id": "fang_prime_blade",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "lith_a14",
+        "name": "A14",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "alternox_prime_stock",
+                "rarity": "RARE"
+            },
+            {
+                "id": "kullervo_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "athodai_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "braton_prime_stock",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "orthos_prime_handle",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
                 "rarity": "COMMON"
             }
         ]
@@ -8192,6 +8544,70 @@
         ]
     },
     {
+        "id": "lith_g15",
+        "name": "G15",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "gyre_prime_neuroptics",
+                "rarity": "RARE"
+            },
+            {
+                "id": "paris_prime_grip",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "fang_prime_blade",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "akbronco_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "lex_prime_receiver",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "lith_g16",
+        "name": "G16",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "glaive_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "boltor_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "sicarus_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "rhino_prime_systems",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "bronco_prime_receiver",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "lith_g2",
         "name": "G2",
         "era": "LITH",
@@ -9504,6 +9920,70 @@
         ]
     },
     {
+        "id": "lith_m11",
+        "name": "M11",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "mag_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "akjagara_prime_link",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "volt_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "bo_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "wyrm_prime_cerebrum",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "lith_m12",
+        "name": "M12",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "mesa_prime_neuroptics",
+                "rarity": "RARE"
+            },
+            {
+                "id": "vectis_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "nyx_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "bo_prime_ornament",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "mag_prime_systems",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "lith_m2",
         "name": "M2",
         "era": "LITH",
@@ -10144,6 +10624,38 @@
         ]
     },
     {
+        "id": "lith_n27",
+        "name": "N27",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "nova_prime_chassis",
+                "rarity": "RARE"
+            },
+            {
+                "id": "dakra_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "ash_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "hikou_prime_stars",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "reaper_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "lith_n3",
         "name": "N3",
         "era": "LITH",
@@ -10496,6 +11008,38 @@
         ]
     },
     {
+        "id": "lith_o8",
+        "name": "O8",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "odonata_prime_wings",
+                "rarity": "RARE"
+            },
+            {
+                "id": "mesa_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "redeemer_prime_blade",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "loki_prime_neuroptics",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "latron_prime_receiver",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "lith_p1",
         "name": "P1",
         "era": "LITH",
@@ -10523,6 +11067,38 @@
             },
             {
                 "id": "helios_prime_carapace",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "lith_p10",
+        "name": "P10",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "perigale_prime_barrel",
+                "rarity": "RARE"
+            },
+            {
+                "id": "yareli_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "daikyu_prime_lower_limb",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "caliban_prime_chassis",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "burston_prime",
                 "rarity": "COMMON"
             }
         ]
@@ -11035,6 +11611,38 @@
             },
             {
                 "id": "zylok_prime_barrel",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "lith_r6",
+        "name": "R6",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "rauta_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "fang_prime_handle",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "perigale_prime_stock",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "kompressa_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "styanax_prime",
                 "rarity": "COMMON"
             }
         ]
@@ -12224,6 +12832,38 @@
         ]
     },
     {
+        "id": "lith_v12",
+        "name": "V12",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "voruna_prime_systems",
+                "rarity": "RARE"
+            },
+            {
+                "id": "steflos_prime_stock",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "vadarya_prime_barrel",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "paris_prime_string",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "braton_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "bronco_prime_receiver",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "lith_v2",
         "name": "V2",
         "era": "LITH",
@@ -12251,6 +12891,38 @@
             },
             {
                 "id": "paris_prime_lower_limb",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "lith_v20",
+        "name": "V20",
+        "era": "LITH",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "vectis_prime_receiver",
+                "rarity": "RARE"
+            },
+            {
+                "id": "wyrm_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "latron_prime_stock",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "mag_prime_neuroptics",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "volt_prime",
                 "rarity": "COMMON"
             }
         ]
@@ -13248,6 +13920,38 @@
         ]
     },
     {
+        "id": "meso_b14",
+        "name": "B14",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "boltor_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "glaive_prime_disc",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "rhino_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "akbronco_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "ankyros_prime",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "meso_b2",
         "name": "B2",
         "era": "MESO",
@@ -13600,6 +14304,38 @@
         ]
     },
     {
+        "id": "meso_c16",
+        "name": "C16",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "carrier_prime_cerebrum",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "ash_prime_neuroptics",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "ember_prime_chassis",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "boar_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "odonata_prime_systems",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "meso_c2",
         "name": "C2",
         "era": "MESO",
@@ -13883,6 +14619,38 @@
             },
             {
                 "id": "2x_forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "meso_d10",
+        "name": "D10",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "daikyu_prime_grip",
+                "rarity": "RARE"
+            },
+            {
+                "id": "sarofang_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "voruna_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "perigale_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "gyre_prime_systems",
                 "rarity": "COMMON"
             }
         ]
@@ -14395,6 +15163,38 @@
             },
             {
                 "id": "forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "meso_e9",
+        "name": "E9",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "ember_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "bo_prime_handle",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "nyx_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "akjagara_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "carrier_prime_carapace",
                 "rarity": "COMMON"
             }
         ]
@@ -17536,6 +18336,38 @@
         ]
     },
     {
+        "id": "meso_s16",
+        "name": "S16",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "steflos_prime_barrel",
+                "rarity": "RARE"
+            },
+            {
+                "id": "kullervo_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "venato_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "corufell_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "bronco_prime_barrel",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "alternox_prime_receiver",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "meso_s2",
         "name": "S2",
         "era": "MESO",
@@ -17563,6 +18395,70 @@
             },
             {
                 "id": "galatine_prime_blade",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "meso_s23",
+        "name": "S23",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "soma_prime_stock",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "boar_prime_barrel",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "nova_prime_systems",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "hikou_prime_pouch",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "carrier_prime_systems",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "meso_s24",
+        "name": "S24",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "sicarus_prime_receiver",
+                "rarity": "RARE"
+            },
+            {
+                "id": "rhino_prime_neuroptics",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "ankyros_prime_blade",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "boltor_prime_barrel",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "bronco_prime",
                 "rarity": "COMMON"
             }
         ]
@@ -18336,6 +19232,70 @@
         ]
     },
     {
+        "id": "meso_v18",
+        "name": "V18",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "vadarya_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "orthos_prime_blade",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "caliban_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "rauta_prime_barrel",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "burston_prime_receiver",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "athodai_prime",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "meso_v19",
+        "name": "V19",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "volt_prime_neuroptics",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "vectis_prime_stock",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "soma_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "wyrm_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "dakra_prime_handle",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "meso_v2",
         "name": "V2",
         "era": "MESO",
@@ -18364,6 +19324,38 @@
             {
                 "id": "volt_prime_chassis",
                 "rarity": "UNCOMMON"
+            }
+        ]
+    },
+    {
+        "id": "meso_v20",
+        "name": "V20",
+        "era": "MESO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "vitrica_prime_handle",
+                "rarity": "RARE"
+            },
+            {
+                "id": "kompressa_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "kestrel_prime_blade",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "paris_prime_upper_limb",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "vadarya_prime",
+                "rarity": "COMMON"
             }
         ]
     },
@@ -19296,6 +20288,38 @@
         ]
     },
     {
+        "id": "neo_a17",
+        "name": "A17",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "afentis_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "alternox_prime_barrel",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "kullervo_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "sarofang_prime_handle",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "daikyu_prime_string",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "neo_a2",
         "name": "A2",
         "era": "NEO",
@@ -19323,6 +20347,38 @@
             },
             {
                 "id": "limbo_prime_systems",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "neo_a26",
+        "name": "A26",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "ash_prime_systems",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "soma_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "boar_prime_receiver",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "frost_prime_chassis",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "loki_prime",
                 "rarity": "COMMON"
             }
         ]
@@ -19936,6 +20992,38 @@
         ]
     },
     {
+        "id": "neo_c12",
+        "name": "C12",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "caliban_prime_systems",
+                "rarity": "RARE"
+            },
+            {
+                "id": "vitrica_prime_blade",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "gyre_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "lex_prime_receiver",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "burston_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
         "id": "neo_c2",
         "name": "C2",
         "era": "NEO",
@@ -20251,6 +21339,38 @@
             },
             {
                 "id": "akarius_prime_barrel",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "neo_d11",
+        "name": "D11",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "dakra_prime_blade",
+                "rarity": "RARE"
+            },
+            {
+                "id": "loki_prime_chassis",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "akjagara_prime_receiver",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "vasto_prime_barrel",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "nova_prime_neuroptics",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
                 "rarity": "COMMON"
             }
         ]
@@ -21751,6 +22871,38 @@
             },
             {
                 "id": "velox_prime_receiver",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "neo_l9",
+        "name": "L9",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "loki_prime_systems",
+                "rarity": "RARE"
+            },
+            {
+                "id": "odonata_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "mesa_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "soma_prime_barrel",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "wyrm_prime_carapace",
                 "rarity": "COMMON"
             },
             {
@@ -23419,6 +24571,102 @@
             },
             {
                 "id": "forma",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "neo_r6",
+        "name": "R6",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "rauta_prime_receiver",
+                "rarity": "RARE"
+            },
+            {
+                "id": "akbronco_prime_link",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "voruna_prime_neuroptics",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "paris_prime_lower_limb",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "citrine_prime_chassis",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "braton_prime_barrel",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "neo_r7",
+        "name": "R7",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "redeemer_prime_handle",
+                "rarity": "RARE"
+            },
+            {
+                "id": "latron_prime",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "ember_prime_systems",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "nyx_prime",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "forma",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "odonata_prime_harness",
+                "rarity": "COMMON"
+            }
+        ]
+    },
+    {
+        "id": "neo_r8",
+        "name": "R8",
+        "era": "NEO",
+        "source": "VAULT",
+        "drops": [
+            {
+                "id": "rhino_prime",
+                "rarity": "RARE"
+            },
+            {
+                "id": "2x_forma",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "glaive_prime_blade",
+                "rarity": "UNCOMMON"
+            },
+            {
+                "id": "ankyros_prime_gauntlet",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "boltor_prime_stock",
+                "rarity": "COMMON"
+            },
+            {
+                "id": "sicarus_prime_barrel",
                 "rarity": "COMMON"
             }
         ]

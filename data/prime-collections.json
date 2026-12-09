@@ -1,5 +1,16 @@
 [
     {
+        "id": "kullervo_collection",
+        "name": "Kullervo",
+        "promoImage": "https://www-static.warframe.com/images/prime-access/kullervo/pa-poster.png",
+        "released": 20261209,
+        "primeSets": [
+            "kullervo_prime",
+            "rauta_prime",
+            "vitrica_prime"
+        ]
+    },
+    {
         "id": "citrine_collection",
         "name": "Citrine",
         "promoImage": "https://www-static.warframe.com/images/prime-access/citrine/pa-poster.png",
