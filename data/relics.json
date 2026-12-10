@@ -419,7 +419,7 @@
         "id": "axi_a21",
         "name": "A21",
         "era": "AXI",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "alternox_prime_stock",
@@ -451,7 +451,7 @@
         "id": "axi_a22",
         "name": "A22",
         "era": "AXI",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "afentis_prime",
@@ -515,7 +515,7 @@
         "id": "axi_a24",
         "name": "A24",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "alternox_prime",
@@ -579,7 +579,7 @@
         "id": "axi_a27",
         "name": "A27",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "akjagara_prime_barrel",
@@ -899,7 +899,7 @@
         "id": "axi_b13",
         "name": "B13",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "boar_prime_stock",
@@ -1795,7 +1795,7 @@
         "id": "axi_d6",
         "name": "D6",
         "era": "AXI",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "dual_zoren_prime_blade",
@@ -1987,7 +1987,7 @@
         "id": "axi_f6",
         "name": "F6",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "frost_prime",
@@ -2979,7 +2979,7 @@
         "id": "axi_k13",
         "name": "K13",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "kompressa_prime_barrel",
@@ -3011,7 +3011,7 @@
         "id": "axi_k14",
         "name": "K14",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "kullervo_prime_neuroptics",
@@ -3907,7 +3907,7 @@
         "id": "axi_n26",
         "name": "N26",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "nyx_prime_neuroptics",
@@ -4387,7 +4387,7 @@
         "id": "axi_p10",
         "name": "P10",
         "era": "AXI",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "perigale_prime_barrel",
@@ -5219,7 +5219,7 @@
         "id": "axi_s21",
         "name": "S21",
         "era": "AXI",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "steflos_prime_barrel",
@@ -5251,7 +5251,7 @@
         "id": "axi_s22",
         "name": "S22",
         "era": "AXI",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "scindo_prime_blade",
@@ -6787,7 +6787,7 @@
         "id": "lith_a13",
         "name": "A13",
         "era": "LITH",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "alternox_prime",
@@ -6819,7 +6819,7 @@
         "id": "lith_a14",
         "name": "A14",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "alternox_prime_stock",
@@ -7683,7 +7683,7 @@
         "id": "lith_c15",
         "name": "C15",
         "era": "LITH",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "cedo_prime",
@@ -8515,7 +8515,7 @@
         "id": "lith_g14",
         "name": "G14",
         "era": "LITH",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "gyre_prime_neuroptics",
@@ -8579,7 +8579,7 @@
         "id": "lith_g16",
         "name": "G16",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "glaive_prime",
@@ -9827,7 +9827,7 @@
         "id": "lith_l8",
         "name": "L8",
         "era": "LITH",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "lavos_prime_systems",
@@ -9923,7 +9923,7 @@
         "id": "lith_m11",
         "name": "M11",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "mag_prime",
@@ -9955,7 +9955,7 @@
         "id": "lith_m12",
         "name": "M12",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "mesa_prime_neuroptics",
@@ -10627,7 +10627,7 @@
         "id": "lith_n27",
         "name": "N27",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "nova_prime_chassis",
@@ -11011,7 +11011,7 @@
         "id": "lith_o8",
         "name": "O8",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "odonata_prime_wings",
@@ -11619,7 +11619,7 @@
         "id": "lith_r6",
         "name": "R6",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "rauta_prime",
@@ -12803,7 +12803,7 @@
         "id": "lith_v11",
         "name": "V11",
         "era": "LITH",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "voruna_prime_systems",
@@ -12899,7 +12899,7 @@
         "id": "lith_v20",
         "name": "V20",
         "era": "LITH",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "vectis_prime_receiver",
@@ -13923,7 +13923,7 @@
         "id": "meso_b14",
         "name": "B14",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "boltor_prime",
@@ -14275,7 +14275,7 @@
         "id": "meso_c11",
         "name": "C11",
         "era": "MESO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "citrine_prime",
@@ -14307,7 +14307,7 @@
         "id": "meso_c16",
         "name": "C16",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "carrier_prime_cerebrum",
@@ -14851,7 +14851,7 @@
         "id": "meso_d8",
         "name": "D8",
         "era": "MESO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "daikyu_prime_grip",
@@ -14883,7 +14883,7 @@
         "id": "meso_d9",
         "name": "D9",
         "era": "MESO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "dual_zoren_prime_blade",
@@ -15171,7 +15171,7 @@
         "id": "meso_e9",
         "name": "E9",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "ember_prime",
@@ -18339,7 +18339,7 @@
         "id": "meso_s16",
         "name": "S16",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "steflos_prime_barrel",
@@ -18403,7 +18403,7 @@
         "id": "meso_s23",
         "name": "S23",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "soma_prime_stock",
@@ -18435,7 +18435,7 @@
         "id": "meso_s24",
         "name": "S24",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "sicarus_prime_receiver",
@@ -19203,7 +19203,7 @@
         "id": "meso_v17",
         "name": "V17",
         "era": "MESO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "voruna_prime_systems",
@@ -19235,7 +19235,7 @@
         "id": "meso_v18",
         "name": "V18",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "vadarya_prime",
@@ -19267,7 +19267,7 @@
         "id": "meso_v19",
         "name": "V19",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "volt_prime_neuroptics",
@@ -19331,7 +19331,7 @@
         "id": "meso_v20",
         "name": "V20",
         "era": "MESO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "vitrica_prime_handle",
@@ -20259,7 +20259,7 @@
         "id": "neo_a16",
         "name": "A16",
         "era": "NEO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "athodai_prime_barrel",
@@ -20291,7 +20291,7 @@
         "id": "neo_a17",
         "name": "A17",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "afentis_prime",
@@ -20355,7 +20355,7 @@
         "id": "neo_a26",
         "name": "A26",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "ash_prime_systems",
@@ -20963,7 +20963,7 @@
         "id": "neo_c11",
         "name": "C11",
         "era": "NEO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "caliban_prime_systems",
@@ -20995,7 +20995,7 @@
         "id": "neo_c12",
         "name": "C12",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "caliban_prime_systems",
@@ -21347,7 +21347,7 @@
         "id": "neo_d11",
         "name": "D11",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "dakra_prime_blade",
@@ -22883,7 +22883,7 @@
         "id": "neo_l9",
         "name": "L9",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "loki_prime_systems",
@@ -24579,7 +24579,7 @@
         "id": "neo_r6",
         "name": "R6",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "rauta_prime_receiver",
@@ -24611,7 +24611,7 @@
         "id": "neo_r7",
         "name": "R7",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "redeemer_prime_handle",
@@ -24643,7 +24643,7 @@
         "id": "neo_r8",
         "name": "R8",
         "era": "NEO",
-        "source": "VAULT",
+        "source": "MISSION",
         "drops": [
             {
                 "id": "rhino_prime",
@@ -25763,7 +25763,7 @@
         "id": "neo_v13",
         "name": "V13",
         "era": "NEO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "vadarya_prime",
