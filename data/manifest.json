@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-09T17:03:39.094440200Z",
+    "generatedAt": "2026-12-10T11:33:51.777721900Z",
     "generatorVersion": "1.0.0",
     "files": [
         {
@@ -9,8 +9,8 @@
         },
         {
             "name": "prime-sets.json",
-            "size": 102372,
-            "sha256": "04745f61e6da22d73bdb18b22d35a14b7c49f000d33c6ea80a6ab6470926bb8a"
+            "size": 102376,
+            "sha256": "6477dc08c74d9f9289e0c0e9ab453715fbddda37d57387c59db330092620b6db"
         },
         {
             "name": "relics.json",
