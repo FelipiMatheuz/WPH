@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-11T13:56:53.242547044Z",
+    "generatedAt": "2026-12-12T13:54:51.661984027Z",
     "generatorVersion": "1.0.0",
     "files": [
         {
@@ -14,8 +14,8 @@
         },
         {
             "name": "relics.json",
-            "size": 645647,
-            "sha256": "d534c9382b0c122b5ec5136a15a4e1df5ac7525d4080fbf47d2345dbbb835948"
+            "size": 646445,
+            "sha256": "3537206b23c3571ca529a040d9152235cc3c42272786a228100a63d5b7ce195b"
         }
     ]
 }
