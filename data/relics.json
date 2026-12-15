@@ -19331,7 +19331,7 @@
         "id": "meso_v20",
         "name": "V20",
         "era": "MESO",
-        "source": "MISSION",
+        "source": "VAULT",
         "drops": [
             {
                 "id": "vitrica_prime_handle",
